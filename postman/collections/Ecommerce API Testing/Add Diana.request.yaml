@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://127.0.0.1:5000/users
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "name": "Diana Prince",
+      "email": "diana@example.com",
+      "address": "100 Gateway Blvd"
+    }
+order: 489761276445511

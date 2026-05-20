@@ -1,0 +1,5 @@
+$kind: http-request
+name: Add product to order
+url: http://127.0.0.1:5000/orders/1/add_product/2
+method: PUT
+order: 3796572210997843
